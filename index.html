@@ -232,13 +232,13 @@
         </footer>
 
         <!-- Попап -->
-        <div class="popup-overlay" id="popup-overlay">
+        <div class="popup-overlay popup--hide" id="popup-overlay">
             <div class="popup">
-                <button class="popup-close">&times;</button>
+                <button class="popup-close" id="popup-close">&times;</button>
                 <h2>Свяжитесь с нами</h2>
                 <p>Заполните форму, и мы свяжемся с вами в ближайшее время.</p>
-                <form id="popup-form">
-                    <div style="margin-bottom: 15px">
+                <div style="margin-bottom: 15px">
+                        <form id="popup-form">
                         <label
                             for="popup-name"
                             style="display: block; margin-bottom: 5px">
@@ -290,6 +290,7 @@
                 </form>
             </div>
         </div>
+        <script src="script.js"></script>
     </body>
 </html>
 
